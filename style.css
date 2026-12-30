@@ -120,7 +120,7 @@ h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.01e
   backdrop-filter:blur(2px);transform-style:preserve-3d;will-change:transform;
   transition:transform .25s cubic-bezier(.22,1,.36,1);
   animation:posterin 1s cubic-bezier(.22,1,.36,1) both}
-@keyframes posterin{from{opacity:0;transform:translateY(40px) scale(.94)}to{opacity:1}}
+@keyframes posterin{from{opacity:0}to{opacity:1}}
 @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
 .hero-photo{display:block;position:relative;z-index:1;max-height:80vh;width:auto;max-width:100%;border-radius:10px;
   animation:floaty 7s ease-in-out infinite;
