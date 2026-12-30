@@ -55,7 +55,35 @@
     });
   }
 
-  /* ---- hero parallax ---- */
+  /* ---- cursor-follow 3D tilt on the hero photo ---- */
+  if(fine && !reduce){
+    var heroSec=document.querySelector('.hero');
+    var frame=document.querySelector('.poster-frame');
+    if(heroSec && frame){
+      heroSec.addEventListener('mousemove', function(e){
+        var r=heroSec.getBoundingClientRect();
+        var px=(e.clientX-r.left)/r.width-0.5;   // -0.5 .. 0.5
+        var py=(e.clientY-r.top)/r.height-0.5;
+        frame.style.transform='rotateY('+(px*18).toFixed(2)+'deg) rotateX('+(-py*12).toFixed(2)+'deg) translateZ(30px)';
+      },{passive:true});
+      heroSec.addEventListener('mouseleave', function(){ frame.style.transform=''; });
+    }
+
+    /* ---- cursor-follow tilt + shine on archive cards ---- */
+    document.querySelectorAll('.slot').forEach(function(card){
+      card.addEventListener('mousemove', function(e){
+        var r=card.getBoundingClientRect();
+        var px=(e.clientX-r.left)/r.width-0.5;
+        var py=(e.clientY-r.top)/r.height-0.5;
+        card.style.transform='rotateY('+(px*12).toFixed(2)+'deg) rotateX('+(-py*12).toFixed(2)+'deg) translateZ(14px) scale(1.03)';
+        card.style.setProperty('--sx',(e.clientX-r.left)+'px');
+        card.style.setProperty('--sy',(e.clientY-r.top)+'px');
+      },{passive:true});
+      card.addEventListener('mouseleave', function(){ card.style.transform=''; });
+    });
+  }
+
+  /* ---- hero scroll parallax ---- */
   var poster=document.getElementById('poster');
   if(poster && !reduce) addEventListener('scroll', function(){
     var y=scrollY; if(y<800) poster.style.translate='0 '+(y*0.04)+'px';

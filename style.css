@@ -104,7 +104,7 @@ h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.01e
 .btn-ghost .tri{border-left-color:#fff}
 .plus{font-size:1.25rem;line-height:0}
 
-.hero-poster{position:relative;align-self:stretch;display:flex;align-items:center;justify-content:center;min-height:62vh}
+.hero-poster{position:relative;align-self:stretch;display:flex;align-items:center;justify-content:center;min-height:62vh;perspective:1100px}
 /* animated red↔purple glow halo behind the photo */
 .poster-glow{position:absolute;z-index:0;width:86%;height:80%;top:3%;left:7%;border-radius:50%;
   background:radial-gradient(circle,rgba(168,85,247,.55),rgba(229,9,20,.28) 42%,transparent 66%);
@@ -117,11 +117,13 @@ h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.01e
   padding:10px;border:1px solid rgba(168,85,247,.35);
   background:linear-gradient(150deg,rgba(168,85,247,.18),rgba(255,255,255,.04) 40%,rgba(229,9,20,.14));
   box-shadow:0 24px 60px rgba(120,40,200,.3),0 8px 24px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.18);
-  backdrop-filter:blur(2px);
-  animation:floaty 7s ease-in-out infinite,posterin 1s cubic-bezier(.22,1,.36,1) both}
-@keyframes posterin{from{opacity:0;transform:translateY(40px) scale(.94)}to{opacity:1;transform:none}}
-@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+  backdrop-filter:blur(2px);transform-style:preserve-3d;will-change:transform;
+  transition:transform .25s cubic-bezier(.22,1,.36,1);
+  animation:posterin 1s cubic-bezier(.22,1,.36,1) both}
+@keyframes posterin{from{opacity:0;transform:translateY(40px) scale(.94)}to{opacity:1}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
 .hero-photo{display:block;position:relative;z-index:1;max-height:80vh;width:auto;max-width:100%;border-radius:10px;
+  animation:floaty 7s ease-in-out infinite;
   -webkit-mask-image:radial-gradient(135% 118% at 52% 42%,#000 60%,transparent 93%),linear-gradient(to bottom,#000 74%,transparent 99%);
   mask-image:radial-gradient(135% 118% at 52% 42%,#000 60%,transparent 93%),linear-gradient(to bottom,#000 74%,transparent 99%);
   -webkit-mask-composite:source-in;mask-composite:intersect}
@@ -191,10 +193,15 @@ h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.01e
 .skill-card p{color:#bcbcbc;font-size:.92rem;margin-bottom:14px}
 
 /* projects / slots */
-.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;perspective:1200px}
 .slot{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px 18px;
-  display:flex;flex-direction:column;overflow:hidden;transition:transform .2s,border-color .2s,background .2s}
-.slot:hover{transform:scale(1.03);border-color:var(--red);background:var(--panel2);z-index:2}
+  display:flex;flex-direction:column;overflow:hidden;transform-style:preserve-3d;will-change:transform;
+  transition:border-color .2s,background .2s,box-shadow .2s,transform .3s cubic-bezier(.22,1,.36,1)}
+.slot::after{content:"";position:absolute;inset:0;border-radius:12px;pointer-events:none;opacity:0;transition:opacity .25s;
+  background:radial-gradient(260px circle at var(--sx,50%) var(--sy,50%),rgba(180,120,255,.18),transparent 60%)}
+.slot:hover{border-color:var(--red);background:var(--panel2);z-index:2;
+  box-shadow:0 20px 44px rgba(120,40,200,.3)}
+.slot:hover::after{opacity:1}
 .slot-top{display:flex;align-items:center;gap:8px;margin-bottom:14px}
 .slot-top .ep{font-family:Bebas,sans-serif;letter-spacing:.08em;color:#cfcfcf;font-size:.9rem}
 .slot-top .match{color:#46d369;font-size:.72rem;font-weight:600;margin-left:auto}
