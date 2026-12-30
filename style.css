@@ -105,17 +105,39 @@ h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.01e
 .plus{font-size:1.25rem;line-height:0}
 
 .hero-poster{position:relative;align-self:stretch;display:flex;align-items:center;justify-content:center;min-height:62vh}
-.poster-glow{position:absolute;z-index:0;width:84%;height:76%;top:4%;left:8%;border-radius:50%;
-  background:radial-gradient(circle,rgba(229,9,20,.5),rgba(229,9,20,0) 64%);filter:blur(48px)}
-.hero-photo{position:relative;z-index:2;max-height:84vh;width:auto;max-width:100%;border-radius:8px;
-  -webkit-mask-image:radial-gradient(130% 115% at 52% 42%,#000 58%,transparent 92%),linear-gradient(to bottom,#000 72%,transparent 99%);
-  mask-image:radial-gradient(130% 115% at 52% 42%,#000 58%,transparent 92%),linear-gradient(to bottom,#000 72%,transparent 99%);
+/* animated red↔purple glow halo behind the photo */
+.poster-glow{position:absolute;z-index:0;width:86%;height:80%;top:3%;left:7%;border-radius:50%;
+  background:radial-gradient(circle,rgba(168,85,247,.55),rgba(229,9,20,.28) 42%,transparent 66%);
+  filter:blur(50px);animation:glowpulse 6s ease-in-out infinite}
+@keyframes glowpulse{0%,100%{transform:scale(1);opacity:.9}50%{transform:scale(1.08);opacity:1;
+  background:radial-gradient(circle,rgba(190,110,255,.6),rgba(229,9,20,.3) 44%,transparent 68%)}}
+
+/* glossy glass frame that holds the photo */
+.poster-frame{position:relative;z-index:2;border-radius:16px;overflow:hidden;
+  padding:10px;border:1px solid rgba(168,85,247,.35);
+  background:linear-gradient(150deg,rgba(168,85,247,.18),rgba(255,255,255,.04) 40%,rgba(229,9,20,.14));
+  box-shadow:0 24px 60px rgba(120,40,200,.3),0 8px 24px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.18);
+  backdrop-filter:blur(2px);
+  animation:floaty 7s ease-in-out infinite,posterin 1s cubic-bezier(.22,1,.36,1) both}
+@keyframes posterin{from{opacity:0;transform:translateY(40px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+.hero-photo{display:block;position:relative;z-index:1;max-height:80vh;width:auto;max-width:100%;border-radius:10px;
+  -webkit-mask-image:radial-gradient(135% 118% at 52% 42%,#000 60%,transparent 93%),linear-gradient(to bottom,#000 74%,transparent 99%);
+  mask-image:radial-gradient(135% 118% at 52% 42%,#000 60%,transparent 93%),linear-gradient(to bottom,#000 74%,transparent 99%);
   -webkit-mask-composite:source-in;mask-composite:intersect}
+/* glossy light sweep across the photo */
+.poster-sheen{position:absolute;z-index:3;inset:0;pointer-events:none;border-radius:16px;mix-blend-mode:screen;
+  background:linear-gradient(115deg,transparent 30%,rgba(214,170,255,.0) 42%,rgba(235,220,255,.45) 50%,rgba(180,120,255,.12) 58%,transparent 70%);
+  background-size:260% 260%;animation:sheen 5.5s ease-in-out infinite}
+@keyframes sheen{0%{background-position:160% 0}55%,100%{background-position:-60% 0}}
+@media(prefers-reduced-motion:reduce){.poster-glow,.poster-frame,.poster-sheen{animation:none}}
 .featured-tag{position:absolute;z-index:3;top:7%;left:0;background:var(--red);color:#fff;font-family:Bebas,sans-serif;
   letter-spacing:.12em;font-size:1.05rem;padding:5px 14px 3px;border-radius:4px;transform:rotate(-3deg);box-shadow:0 8px 20px rgba(0,0,0,.5)}
-.poster-card{position:absolute;z-index:3;bottom:4%;right:0;max-width:260px;background:rgba(18,18,18,.82);
-  border:1px solid var(--line);border-radius:10px;padding:14px 16px;backdrop-filter:blur(6px)}
-.pc-label{color:var(--red);font-size:.7rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.poster-card{position:absolute;z-index:4;bottom:4%;right:0;max-width:260px;
+  background:linear-gradient(150deg,rgba(60,20,90,.55),rgba(18,18,18,.78));
+  border:1px solid rgba(168,85,247,.4);border-radius:12px;padding:14px 16px;backdrop-filter:blur(10px);
+  box-shadow:0 10px 30px rgba(120,40,200,.25),inset 0 1px 0 rgba(255,255,255,.12)}
+.pc-label{color:#c79bff;font-size:.7rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
 .poster-card p{color:#c6c6c6;font-size:.84rem;margin-top:6px}
 .hero-foot{position:absolute;bottom:22px;left:clamp(18px,5vw,60px);color:#6f6f6f;font-size:.72rem;letter-spacing:.14em}
 
