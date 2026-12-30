@@ -3,128 +3,280 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pratik Sabale — Android & AI Developer</title>
-<meta name="description" content="Pratik Sabale — Android & AI developer and market trader. Founder of Shambhala Tech.">
+<title>Pratik Sabale — Developer Series</title>
+<meta name="description" content="Pratik Sabale — Android & AI developer and market trader. Founder of Shambhala Tech. A Netflix-style developer portfolio.">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<header class="bar" id="top">
-  <a class="logo" href="#top">PRATIK</a>
-  <nav class="nav">
+<body class="cursor-none">
+
+<!-- custom cursor -->
+<div class="cursor-ring" id="cursorRing"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+
+<!-- intro loader -->
+<div class="loader" id="loader">
+  <div class="loader-inner">
+    <span class="loader-dot"></span>
+    <h1 class="loader-name">PRATIK</h1>
+    <span class="loader-sub">DEVELOPER SERIES</span>
+  </div>
+</div>
+
+<!-- top marquee ticker -->
+<div class="ticker">
+  <div class="ticker-track">
+    <span>ANDROID ENGINEER // &nbsp;•&nbsp; AI &amp; AUTOMATION BUILDER // &nbsp;•&nbsp; MARKET TRADER // &nbsp;•&nbsp; SHAMBHALA TECH FOUNDER // &nbsp;•&nbsp; FULL-STACK WEB // &nbsp;•&nbsp; CONTENT SYSTEMS // &nbsp;•&nbsp;&nbsp;</span>
+    <span>ANDROID ENGINEER // &nbsp;•&nbsp; AI &amp; AUTOMATION BUILDER // &nbsp;•&nbsp; MARKET TRADER // &nbsp;•&nbsp; SHAMBHALA TECH FOUNDER // &nbsp;•&nbsp; FULL-STACK WEB // &nbsp;•&nbsp; CONTENT SYSTEMS // &nbsp;•&nbsp;&nbsp;</span>
+  </div>
+</div>
+
+<!-- nav -->
+<header class="nav" id="top">
+  <a class="brand" href="#top">PRATIK</a>
+  <nav class="nav-links">
     <a href="#top">Home</a>
     <a href="#about">About</a>
-    <a href="#work">Work</a>
+    <a href="#expertise">Expertise</a>
     <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
     <a href="#contact">Contact</a>
   </nav>
-  <a class="hire" href="#contact">Hire me</a>
+  <a class="hire" href="#contact">Hire Me</a>
 </header>
 
 <main>
-  <section class="hero">
-    <div class="hero-copy">
-      <p class="series"><span>Shambhala Originals</span><i></i>Developer Series · 2024–2026</p>
-      <p class="role"><span class="tag">TOP RATED</span>Android &amp; AI Developer · Market Trader</p>
-      <h1>Pratik<br><em>Sabale</em></h1>
-      <p class="meta">Android &nbsp;•&nbsp; Kotlin &nbsp;•&nbsp; Python &nbsp;•&nbsp; React &nbsp;•&nbsp; AI tools</p>
-      <p class="lede">I build Android apps and AI tools, and I trade the Indian markets.
-        Founder of <strong>Shambhala Tech</strong> — one person, from the first idea to launch.</p>
+  <!-- HERO -->
+  <section class="hero glow-section">
+    <div class="hero-copy reveal">
+      <p class="eyebrow"><span class="dot"></span>SHAMBHALA DEVELOPER SERIES &nbsp;|&nbsp; SEASONS 2024&nbsp;–&nbsp;2026</p>
+      <div class="pills">
+        <span>ANDROID</span><span>AI / ML</span><span>4K</span><span class="pill-red">TOP RATED</span>
+      </div>
+      <p class="kicker">Android &amp; AI Developer · Market Trader</p>
+      <h1 class="title">PRATIK<br><em>SABALE</em></h1>
+      <p class="engine"><b>DEV.ENGINE</b> &nbsp;•&nbsp; Android &nbsp;•&nbsp; Kotlin &nbsp;•&nbsp; Python &nbsp;•&nbsp; React &nbsp;•&nbsp; AI Tools</p>
+      <p class="lede">I build Android apps and AI tools, automate content at scale, and trade the Indian markets.
+        Founder of <strong>Shambhala Tech</strong> — one person, from the first idea to a live product.</p>
       <div class="cta-row">
-        <a class="btn btn-play" href="#work"><span class="tri"></span>View projects</a>
-        <a class="btn btn-ghost" href="#contact"><span class="plus">+</span>Contact me</a>
+        <a class="btn btn-play" href="#projects"><span class="tri"></span>View Projects</a>
+        <a class="btn btn-ghost" href="#contact"><span class="plus">+</span>Contact Me</a>
       </div>
     </div>
 
-    <div class="hero-poster">
+    <div class="hero-poster reveal">
       <span class="poster-glow"></span>
-      <span class="featured">Featured Dev</span>
+      <span class="featured-tag">FEATURED DEV</span>
       <img id="poster" class="hero-photo" src="img/hero.jpg" alt="Pratik Sabale" draggable="false">
+      <div class="poster-card">
+        <span class="pc-label">Core Stack &amp; Builds</span>
+        <p>Android apps, AI automation tools, full-stack web, and a demo gold-trading system — shipped solo.</p>
+      </div>
+    </div>
+    <p class="hero-foot">ENGINEERED TO SHIP &nbsp;·&nbsp; [ PORTFOLIO RELEASE v2.6 ]</p>
+  </section>
+
+  <!-- EPISODE 01 — ABOUT -->
+  <section class="episode glow-section" id="about">
+    <div class="ep-head reveal">
+      <span class="ep-no">EPISODE 01 &nbsp;|&nbsp; ABOUT THE DEVELOPER</span>
+      <h2>Origin &amp; Vision.</h2>
+      <p class="ep-syn">EPISODE SYNOPSIS</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-block reveal">
+        <span class="num">01</span>
+        <h3>Background</h3>
+        <p>I'm <strong>Pratik Sabale</strong>, a self-taught builder from Maharashtra, India. I started with
+          trading charts and ended up building the tools I wished I had — Android apps, dashboards and
+          small AI helpers. I translate an idea into a shipped, working product, end to end.</p>
+        <div class="chips sm">
+          <span>Android</span><span>AI &amp; Automation</span><span>Full-Stack Web</span>
+        </div>
+      </div>
+      <div class="about-block reveal">
+        <span class="num">02</span>
+        <h3>Highlights</h3>
+        <ul class="miles">
+          <li>Founder of <b>Shambhala Tech</b> — live consultancy platform.</li>
+          <li>Ships <b>daily content tools</b> for reels, SEO and cross-posting.</li>
+          <li>Runs a <b>demo XAU (gold) trading system</b> with a strict 1:2 plan.</li>
+          <li>Builds and installs <b>Android apps on-device</b>, no desktop.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="season-strip reveal">
+      <span class="strip-label">// SEASON_01 HIGHLIGHTS &nbsp;—&nbsp; Production Stack</span>
+      <div class="chips">
+        <span>Android</span><span>Kotlin</span><span>Java</span><span>Python</span><span>JavaScript</span>
+        <span>React</span><span>Node.js</span><span>FFmpeg</span><span>Linux</span><span>Git</span>
+      </div>
     </div>
   </section>
 
-  <section class="row" id="work">
-    <h2>Projects</h2>
-    <div class="cards">
-      <a class="card feat" href="https://shambhalatech.co.in" target="_blank" rel="noopener">
-        <span class="badge">Live</span>
+  <!-- EPISODE 02 — EXPERTISE -->
+  <section class="episode glow-section" id="expertise">
+    <div class="ep-head reveal">
+      <span class="ep-no">EPISODE 02 &nbsp;|&nbsp; CORE COMPETENCIES</span>
+      <h2>Technical Capabilities.</h2>
+      <p class="ep-syn">DIRECTOR'S CUT</p>
+    </div>
+    <div class="exp-grid">
+      <article class="exp-card reveal">
+        <span class="exp-tag">MOBILE</span><span class="exp-num">01</span>
+        <h3>Android Development</h3>
+        <p>Building and installing Android apps directly on-device with Kotlin/Java — widgets, tools and small products, shipped fast.</p>
+      </article>
+      <article class="exp-card reveal">
+        <span class="exp-tag">INTELLIGENCE</span><span class="exp-num">02</span>
+        <h3>AI &amp; Automation</h3>
+        <p>Wiring up LLM workflows and image/video pipelines to automate reels, captions, SEO and cross-posting at scale.</p>
+      </article>
+      <article class="exp-card reveal">
+        <span class="exp-tag">WEB</span><span class="exp-num">03</span>
+        <h3>Full-Stack Web</h3>
+        <p>Responsive sites and dashboards with React, JavaScript and clean CSS, deployed on Vercel and GitHub Pages.</p>
+      </article>
+      <article class="exp-card reveal">
+        <span class="exp-tag">MARKETS</span><span class="exp-num">04</span>
+        <h3>Trading Systems</h3>
+        <p>Rule-based market analysis and a demo gold-trading workflow with disciplined risk, sizing and session timing.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="episode glow-section" id="skills">
+    <div class="skills-marquee reveal"><span>SKILLS &nbsp;·&nbsp; SKILLS &nbsp;·&nbsp; SKILLS &nbsp;·&nbsp; SKILLS &nbsp;·&nbsp; SKILLS &nbsp;·&nbsp; SKILLS &nbsp;·&nbsp;</span></div>
+    <div class="skill-grid">
+      <article class="skill-card reveal"><span class="sc-tag">UI / INTERACTION</span><span class="sc-no">[ 01 / 06 ]</span>
+        <h3>Frontend Engineering</h3>
+        <p>Responsive, interactive interfaces with React, JavaScript, HTML5, CSS3 and clean animation.</p>
+        <div class="chips sm"><span>React</span><span>JavaScript</span><span>HTML5</span><span>CSS3</span></div></article>
+      <article class="skill-card reveal"><span class="sc-tag">MOBILE</span><span class="sc-no">[ 02 / 06 ]</span>
+        <h3>Android Development</h3>
+        <p>On-device Android builds with Kotlin and Java — apps, widgets and automation tools.</p>
+        <div class="chips sm"><span>Kotlin</span><span>Java</span><span>Android SDK</span><span>APK</span></div></article>
+      <article class="skill-card reveal"><span class="sc-tag">INTELLIGENCE</span><span class="sc-no">[ 03 / 06 ]</span>
+        <h3>AI &amp; Automation</h3>
+        <p>LLM workflows, image/video generation and pipelines that automate content end to end.</p>
+        <div class="chips sm"><span>LLMs</span><span>Python</span><span>FFmpeg</span><span>Prompting</span></div></article>
+      <article class="skill-card reveal"><span class="sc-tag">INFRASTRUCTURE</span><span class="sc-no">[ 04 / 06 ]</span>
+        <h3>Deploy &amp; DevOps</h3>
+        <p>Shipping sites and tools with Git, GitHub Pages, Vercel and a Linux workflow.</p>
+        <div class="chips sm"><span>Git</span><span>GitHub</span><span>Vercel</span><span>Linux</span></div></article>
+      <article class="skill-card reveal"><span class="sc-tag">MARKETS</span><span class="sc-no">[ 05 / 06 ]</span>
+        <h3>Market Trading</h3>
+        <p>Rule-based NSE/BSE and gold analysis with disciplined risk, sizing and journaling.</p>
+        <div class="chips sm"><span>XAU / Gold</span><span>NSE / BSE</span><span>Risk 1:2</span><span>MT5</span></div></article>
+      <article class="skill-card reveal"><span class="sc-tag">GROWTH</span><span class="sc-no">[ 06 / 06 ]</span>
+        <h3>Content &amp; SEO</h3>
+        <p>Daily reels, cross-posting and keyword-first captions across YouTube, Instagram and Facebook.</p>
+        <div class="chips sm"><span>SEO</span><span>Reels</span><span>YouTube</span><span>Analytics</span></div></article>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="episode glow-section" id="projects">
+    <div class="ep-head reveal">
+      <span class="ep-no">ORIGINALS &nbsp;|&nbsp; ARCHIVE_SLOTS</span>
+      <h2>Featured Builds.</h2>
+      <p class="ep-syn">SEASON 01</p>
+    </div>
+    <div class="slots">
+      <a class="slot reveal" href="https://shambhalatech.co.in" target="_blank" rel="noopener">
+        <div class="slot-top"><span class="ep">S01 E01</span><span class="match">99% Match</span><span class="hd">HD</span></div>
+        <span class="genre">Web Platform</span>
         <h3>Shambhala Tech</h3>
-        <p>My consultancy site — services, a partner network and an AI brief builder.</p>
-        <span class="go">shambhalatech.co.in</span>
+        <p>Consultancy platform with services, a partner network and an AI brief builder.</p>
+        <div class="chips sm"><span>React</span><span>Web</span><span>Razorpay</span></div>
       </a>
-      <a class="card" href="https://sabale-pratik.github.io/reacts-portfolio/" target="_blank" rel="noopener">
-        <span class="badge">New</span>
+      <a class="slot reveal" href="https://sabale-pratik.github.io/reacts-portfolio/" target="_blank" rel="noopener">
+        <div class="slot-top"><span class="ep">S01 E02</span><span class="match">98% Match</span><span class="hd">HD</span></div>
+        <span class="genre">Interactive Web</span>
         <h3>Reactive Portfolio</h3>
-        <p>A smoky hero with a 3D character that follows your cursor.</p>
-        <span class="go">Open</span>
+        <p>A smoky hero with a 3D character that follows your cursor in real time.</p>
+        <div class="chips sm"><span>JavaScript</span><span>Canvas</span><span>CSS</span></div>
       </a>
-      <a class="card" href="https://sabale-pratik.github.io/open-world-portfolio/" target="_blank" rel="noopener">
-        <span class="badge">Experiment</span>
+      <a class="slot reveal" href="https://sabale-pratik.github.io/open-world-portfolio/" target="_blank" rel="noopener">
+        <div class="slot-top"><span class="ep">S01 E03</span><span class="match">97% Match</span><span class="hd">HD</span></div>
+        <span class="genre">Creative Web</span>
         <h3>Open-World Portfolio</h3>
         <p>My story as a scroll-through game — cinematic scenes and neon skills.</p>
-        <span class="go">Play</span>
+        <div class="chips sm"><span>JavaScript</span><span>Animation</span><span>SVG</span></div>
       </a>
-      <a class="card" href="https://github.com/sabale-pratik/shambhala-erp" target="_blank" rel="noopener">
-        <span class="badge">Product</span>
+      <a class="slot reveal" href="https://github.com/sabale-pratik/shambhala-erp" target="_blank" rel="noopener">
+        <div class="slot-top"><span class="ep">S01 E04</span><span class="match">99% Match</span><span class="hd">HD</span></div>
+        <span class="genre">Business Software</span>
         <h3>Shambhala ERP</h3>
         <p>A branded ERPNext build with a one-tap local launcher.</p>
-        <span class="go">GitHub</span>
+        <div class="chips sm"><span>ERPNext</span><span>Python</span><span>Linux</span></div>
       </a>
-      <a class="card" href="https://github.com/sabale-pratik/shambhala-reel-creator" target="_blank" rel="noopener">
-        <span class="badge">Tool</span>
+      <a class="slot reveal" href="https://github.com/sabale-pratik/shambhala-reel-creator" target="_blank" rel="noopener">
+        <div class="slot-top"><span class="ep">S01 E05</span><span class="match">96% Match</span><span class="hd">HD</span></div>
+        <span class="genre">Creator Tool</span>
         <h3>Reel Creator</h3>
-        <p>A desktop reel maker with FFmpeg previews and safe publishing.</p>
-        <span class="go">GitHub</span>
+        <p>A reel maker with FFmpeg previews and safe publishing to multiple platforms.</p>
+        <div class="chips sm"><span>FFmpeg</span><span>Node.js</span><span>Automation</span></div>
       </a>
-      <a class="card" href="https://github.com/sabale-pratik" target="_blank" rel="noopener">
-        <span class="badge">More</span>
-        <h3>GitHub</h3>
-        <p>Android apps, trading scripts and smaller builds.</p>
-        <span class="go">github.com/sabale-pratik</span>
+      <a class="slot reveal" href="https://github.com/sabale-pratik" target="_blank" rel="noopener">
+        <div class="slot-top"><span class="ep">S01 E06</span><span class="match">98% Match</span><span class="hd">HD</span></div>
+        <span class="genre">Mobile</span>
+        <h3>Android App Lab</h3>
+        <p>Small Android apps and widgets built and installed directly on-device.</p>
+        <div class="chips sm"><span>Kotlin</span><span>Java</span><span>Android</span></div>
+      </a>
+      <a class="slot reveal" href="https://github.com/sabale-pratik" target="_blank" rel="noopener">
+        <div class="slot-top"><span class="ep">S01 E07</span><span class="match">97% Match</span><span class="hd">HD</span></div>
+        <span class="genre">Markets</span>
+        <h3>XAU Trading System</h3>
+        <p>A demo gold-trading workflow with disciplined 1:2 risk and session timing.</p>
+        <div class="chips sm"><span>MT5</span><span>Python</span><span>Risk</span></div>
+      </a>
+      <a class="slot reveal" href="https://github.com/sabale-pratik" target="_blank" rel="noopener">
+        <div class="slot-top"><span class="ep">S01 E08</span><span class="match">100% Match</span><span class="hd">HD</span></div>
+        <span class="genre">AI &amp; Content</span>
+        <h3>Content Automation</h3>
+        <p>AI pipelines for captions, SEO keywords and cross-posting across channels.</p>
+        <div class="chips sm"><span>LLMs</span><span>Python</span><span>SEO</span></div>
       </a>
     </div>
   </section>
 
-  <section class="row skills" id="skills">
-    <h2>Skills</h2>
-    <div class="chips">
-      <span>Android</span><span>Kotlin</span><span>Java</span><span>Python</span><span>JavaScript</span>
-      <span>React</span><span>Node.js</span><span>AI tools</span><span>FFmpeg</span><span>Git &amp; GitHub</span>
-      <span>Vercel</span><span>Linux</span><span>SEO</span><span>Market trading</span>
+  <!-- CONTACT -->
+  <section class="episode contact glow-section" id="contact">
+    <div class="ep-head reveal">
+      <span class="ep-no">EPISODE 04 &nbsp;|&nbsp; GET IN TOUCH</span>
+      <h2>Let's Build Something.</h2>
+      <p class="ep-syn">SEND A SIGNAL</p>
     </div>
-  </section>
-
-  <section class="row about" id="about">
-    <h2>About</h2>
-    <div class="about-grid">
-      <p>I started with trading charts and ended up building the tools I wished I had — apps,
-        dashboards and small AI helpers. I run <strong>Shambhala Tech</strong>, where I take an idea
-        from the first call to a live product. I like shipping fast and keeping things simple.
-        Based in Maharashtra, India.</p>
-      <ul class="facts">
-        <li><b>Builds</b><span>Android, web, AI tools</span></li>
-        <li><b>Trades</b><span>NSE / BSE, gold</span></li>
-        <li><b>Runs</b><span>Shambhala Tech</span></li>
-        <li><b>Works</b><span>Solo, end to end</span></li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="row contact" id="contact">
-    <h2>Let's work together</h2>
-    <p class="lede">A website, an app, or a tool for your business — tell me the idea and I'll tell you how I'd ship it.</p>
-    <div class="cta-row center">
-      <a class="btn btn-play" href="https://shambhalatech.co.in/contact/" target="_blank" rel="noopener"><span class="tri"></span>Start a project</a>
-      <a class="btn btn-ghost" href="mailto:pratik@shambhalatech.co.in">pratik@shambhalatech.co.in</a>
-    </div>
-    <div class="social">
-      <a href="https://github.com/sabale-pratik" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://www.youtube.com/@shambhala_io" target="_blank" rel="noopener">YouTube</a>
-      <a href="https://shambhalatech.co.in" target="_blank" rel="noopener">Website</a>
+    <div class="contact-box reveal">
+      <p class="contact-lede">Ready to start a project or collaboration? A website, an app, or a tool for your business —
+        tell me the idea and I'll tell you how I'd ship it.</p>
+      <div class="cta-row center">
+        <a class="btn btn-play" href="https://shambhalatech.co.in/contact/" target="_blank" rel="noopener"><span class="tri"></span>Start a Project</a>
+        <a class="btn btn-ghost" href="mailto:pratik@shambhalatech.co.in"><span class="plus">+</span>pratik@shambhalatech.co.in</a>
+      </div>
     </div>
   </section>
 </main>
 
-<footer class="foot"><span>© 2026 Pratik Sabale</span><span>Shambhala Tech</span></footer>
+<footer class="foot">
+  <div class="foot-top">
+    <span class="brand">PRATIK</span>
+    <span class="foot-series">// SHAMBHALA DEVELOPER SERIES • SEASON 2026</span>
+  </div>
+  <div class="foot-links">
+    <a href="#top">Home</a><a href="#about">About</a><a href="#expertise">Expertise</a>
+    <a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+  </div>
+  <div class="foot-social">
+    <a href="https://github.com/sabale-pratik" target="_blank" rel="noopener">GitHub</a> //
+    <a href="https://www.youtube.com/@shambhala_io" target="_blank" rel="noopener">YouTube</a> //
+    <a href="https://shambhalatech.co.in" target="_blank" rel="noopener">Website</a>
+  </div>
+  <p class="foot-base">LOCATION: MAHARASHTRA, IN &nbsp;·&nbsp; © 2026 Pratik Sabale. All Rights Reserved. &nbsp;·&nbsp; STREAMING WORLDWIDE</p>
+</footer>
+
 <script src="app.js"></script>
 </body>
 </html>
